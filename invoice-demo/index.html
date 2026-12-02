@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09111f">
+<meta name="description" content="Watch Karam Alawaj's Cloud Invoice SaaS product demonstration.">
+<title>Cloud Invoice SaaS | Product Demo</title>
+<style>
+:root{color-scheme:dark;--bg:#090f1b;--ink:#f5f8ff;--muted:#b1bdd1;--line:#28374b;--accent:#71dcff}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 75% 22%,#16314b 0,transparent 46%),linear-gradient(155deg,#111d2c,var(--bg) 64%);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100svh}
+.shell{max-width:1060px;margin:auto;padding:24px clamp(18px,4vw,48px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:34px}
+.brand{font-weight:800;letter-spacing:.16em;font-size:13px;color:var(--accent)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.back{font-size:13px;color:var(--muted)}
+main{display:grid;grid-template-columns:1fr minmax(280px,420px);gap:clamp(28px,6vw,80px);align-items:center}
+.eyebrow{font-size:12px;color:var(--accent);letter-spacing:.15em;text-transform:uppercase;font-weight:750;margin:0 0 11px}
+h1{font-size:clamp(32px,5vw,60px);line-height:1.07;letter-spacing:-.04em;margin:0 0 16px}
+.summary{max-width:480px;margin:0 0 20px;color:var(--muted);font-size:clamp(15px,2vw,18px)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.meta span{border:1px solid var(--line);padding:5px 10px;border-radius:99px;color:#dce8f8;font-size:12px;background:#122035}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:24px}.action{background:#e9f5ff;color:#0b1c2b;padding:11px 16px;border-radius:8px;font-size:14px;font-weight:700}
+.player{width:100%;max-width:420px;margin:auto;overflow:hidden;border:1px solid #38516a;border-radius:20px;background:#02060c;box-shadow:0 22px 70px #0008}
+video{display:block;width:100%;height:auto;aspect-ratio:9/16;max-height:76svh;background:#02060c;object-fit:contain}
+.note{margin-top:12px;text-align:center;color:var(--muted);font-size:12px}
+footer{margin-top:34px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12px}
+@media(max-width:720px){.shell{padding-top:18px}header{margin-bottom:24px}.back{font-size:12px}main{grid-template-columns:1fr;gap:20px}.summary{font-size:15px;margin-bottom:10px}.meta{margin:14px 0}.actions{margin-top:16px}.player{max-width:370px}video{max-height:none}footer{margin-top:24px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header><span class="brand">KRM / PRODUCT SHOWCASE</span><a class="back" href="https://github.com/Karamalawaj/invoice-app-showcase">← Back to GitHub</a></header>
+<main>
+<section aria-labelledby="product-title">
+<p class="eyebrow">Official product demonstration</p>
+<h1 id="product-title">Cloud Invoice SaaS</h1>
+<p class="summary">A bilingual, multi-tenant platform for invoicing, branded financial documents and organized client accounts.</p>
+<div class="meta"><span>29 seconds</span><span>Arabic</span><span>Audio included</span></div>
+<p class="summary" lang="ar" dir="rtl">شاهد نظام الفواتير وإدارة حسابات العملاء أثناء العمل.</p>
+<div class="actions"><a class="action" href="https://github.com/Karamalawaj/invoice-app-showcase">Explore the project</a><a href="product-demo.mp4" download>Download video</a></div>
+</section>
+<section aria-label="Product demonstration video"><div class="player"><video controls playsinline preload="metadata" poster="poster.webp" aria-label="Cloud Invoice SaaS demonstration" width="720" height="1280"><source src="product-demo.mp4" type="video/mp4">Your browser does not support embedded video. <a href="product-demo.mp4">Open the MP4.</a></video></div><p class="note">Press play to watch the full demonstration with audio.</p></section>
+</main>
+<footer>Designed and developed by Karam Alawaj · UAE · 2026</footer>
+</div>
+</body>
+</html>
